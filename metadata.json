@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aaryan Media – Video Editing Mastery copy",
+  "description": "Premium Framer-ready creator landing page for Aaryan Media Video Editing Mastery cohort with interactive curriculum, student video player, pricing tiers, and masonry stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
